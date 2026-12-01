@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-26T03:48:36+01:00",
+ "generado": "2026-12-01T07:48:04+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,61 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17338380,
+   "titulo": "La noche en 24 horas - 30/11/26",
+   "inicio": "2026-11-30T22:00:00+01:00",
+   "duracion_s": 9476,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/30-11-26/17338380/",
+   "subtitulos": "https://api.rtve.es/api/videos/17338380/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 65,
+     "tipo": "mesa",
+     "texto": "Juanma Lamet · Carlos E. Cué · Ainhoa Martínez Hoyos · Jesús Maraña",
+     "personas": [
+      {
+       "forma": "Juan Malamech",
+       "estado": "candidata",
+       "id": "juanma-lamet",
+       "nombre": "Juanma Lamet",
+       "apoyos": [
+        "esa noche también sale «Juan Malamed»"
+       ]
+      },
+      {
+       "forma": "Carlos Elordicué",
+       "estado": "automatica",
+       "id": "carlos-e-cue",
+       "nombre": "Carlos E. Cué"
+      },
+      {
+       "forma": "Ainhoa Martínez Hoyos",
+       "estado": "automatica",
+       "id": "ainhoa-martinez-hoyos",
+       "nombre": "Ainhoa Martínez Hoyos"
+      },
+      {
+       "forma": "Jesús Maraña",
+       "estado": "automatica",
+       "id": "jesus-marana",
+       "nombre": "Jesús Maraña"
+      }
+     ]
+    },
+    {
+     "seg": 2604,
+     "tipo": "plato",
+     "texto": "Pablo Simón"
+    },
+    {
+     "seg": 9438,
+     "tipo": "presentacion",
+     "texto": "Juan Malamed, muy buenas noches. Ainhoa Martínez Hoyos, muy buenas noches."
+    }
+   ]
+  },
   {
    "id": 17331453,
    "titulo": "La noche en 24 horas - 25/11/26",
