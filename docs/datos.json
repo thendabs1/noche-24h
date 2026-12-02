@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T07:48:04+01:00",
+ "generado": "2026-12-02T05:22:22+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,51 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17340279,
+   "titulo": "La noche en 24 horas - 01/12/26",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "duracion_s": 9463,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/01-12-26/17340279/",
+   "subtitulos": "https://api.rtve.es/api/videos/17340279/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 35,
+     "tipo": "mesa",
+     "texto": "Lucía Méndez · Chema Crespo",
+     "personas": [
+      {
+       "forma": "Lucía Méndez",
+       "estado": "automatica",
+       "id": "lucia-mendez",
+       "nombre": "Lucía Méndez"
+      },
+      {
+       "forma": "Chema Crespo",
+       "estado": "automatica",
+       "id": "chema-crespo",
+       "nombre": "Chema Crespo"
+      }
+     ]
+    },
+    {
+     "seg": 1134,
+     "tipo": "conexion",
+     "texto": "fundadores de Podemos. Muy buenas noches desde España"
+    },
+    {
+     "seg": 2856,
+     "tipo": "plato",
+     "texto": "Ignacio Urquizu, profesor de Sociología de la Universidad Complutense de Madrid"
+    },
+    {
+     "seg": 6861,
+     "tipo": "conexion",
+     "texto": "autora derecha por edad, sexo o religión y vamos con ello. Esther Moreno, buenas noches, cuéntanos"
+    }
+   ]
+  },
   {
    "id": 17338380,
    "titulo": "La noche en 24 horas - 30/11/26",
