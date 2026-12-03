@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T05:22:22+01:00",
+ "generado": "2026-12-03T05:55:14+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,69 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17342109,
+   "titulo": "La noche en 24 horas - 02/12/26",
+   "inicio": "2026-12-02T21:55:00+01:00",
+   "duracion_s": 9376,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/02-12-26/17342109/",
+   "subtitulos": "https://api.rtve.es/api/videos/17342109/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 59,
+     "tipo": "conexion",
+     "texto": "y contundentes ante estas acusaciones de la UCO, Esther Moreno, redacción de informativos."
+    },
+    {
+     "seg": 137,
+     "tipo": "mesa",
+     "texto": "Marisa Cruz · Sergio de Blas · Javier García Vila",
+     "personas": [
+      {
+       "forma": "Marisa Cruz",
+       "estado": "automatica",
+       "id": "marisa-cruz",
+       "nombre": "Marisa Cruz"
+      },
+      {
+       "forma": "Sergio de Blas",
+       "estado": null
+      },
+      {
+       "forma": "Javier Garcia Vila",
+       "estado": "automatica",
+       "id": "javier-garcia-vila",
+       "nombre": "Javier García Vila"
+      }
+     ]
+    },
+    {
+     "seg": 1357,
+     "tipo": "conexion",
+     "texto": "Olivia Guillén, buenas noches, cuéntanos."
+    },
+    {
+     "seg": 2351,
+     "seg_fin": 4376,
+     "tipo": "entrevista",
+     "texto": "Miguel Ríos se despide tras 65 años en la carretera \"más por biología que por ganas\"",
+     "url": "https://www.rtve.es/play/videos/la-noche-en-24h/miguel-rios-despide-carretera-biologia-ganas/17342081/",
+     "presenta": "Miguel Ríos, que dentro de seis días, el 8 de",
+     "lugar": "plato"
+    },
+    {
+     "seg": 4433,
+     "tipo": "conexion",
+     "texto": "Relación de informativos, Esther Moreno. Buenas noches, cuéntanos"
+    },
+    {
+     "seg": 6286,
+     "tipo": "conexion",
+     "texto": "Va a ser la primera mujer al frente del partido, aunque de forma temporal ...vamos a la redacción de informativos..."
+    }
+   ]
+  },
   {
    "id": 17340279,
    "titulo": "La noche en 24 horas - 01/12/26",
@@ -3715,6 +3778,16 @@
     {
      "episodio": 17320851,
      "seg": 16
+    }
+   ]
+  },
+  {
+   "forma": "Sergio de Blas",
+   "veces": 1,
+   "noches": [
+    {
+     "episodio": 17342109,
+     "seg": 137
     }
    ]
   },
