@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T05:55:14+01:00",
+ "generado": "2026-12-04T06:53:43+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,46 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17343993,
+   "titulo": "La noche en 24 horas - 03/12/26",
+   "inicio": "2026-12-03T22:00:00+01:00",
+   "duracion_s": 9523,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/03-12-26/17343993/",
+   "subtitulos": "https://api.rtve.es/api/videos/17343993/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 136,
+     "tipo": "mesa",
+     "texto": "Marta Nebot · Lourdes Pérez",
+     "personas": [
+      {
+       "forma": "Marta Nebot",
+       "estado": "automatica",
+       "id": "marta-nebot",
+       "nombre": "Marta Nebot"
+      },
+      {
+       "forma": "Lourdes Pérez",
+       "estado": "automatica",
+       "id": "lourdes-perez",
+       "nombre": "Lourdes Pérez"
+      }
+     ]
+    },
+    {
+     "seg": 2779,
+     "tipo": "plato",
+     "texto": "La escritora Dolores Redondo que presenta"
+    },
+    {
+     "seg": 6980,
+     "tipo": "conexion",
+     "texto": "anuncian que los dos se reunieron ayer en un hotel de Madrid Vamos a la redacción de informativos."
+    }
+   ]
+  },
   {
    "id": 17342109,
    "titulo": "La noche en 24 horas - 02/12/26",
