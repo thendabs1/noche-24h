@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T06:53:43+01:00",
+ "generado": "2026-12-10T05:06:19+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,87 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17350888,
+   "titulo": "La noche en 24 horas - 09/12/26",
+   "inicio": "2026-12-09T21:55:00+01:00",
+   "duracion_s": 9484,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/09-12-26/17350888/",
+   "subtitulos": "https://api.rtve.es/api/videos/17350888/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 27,
+     "tipo": "conexion",
+     "texto": "al partido de extrema derecha y que preside el propio Santiago Abascal. Marcos Fernández, Redacción de Informativos,"
+    },
+    {
+     "seg": 71,
+     "tipo": "mesa",
+     "texto": "Elsa García de Blas · Ainhoa Martínez Hoyos · Jesús Maraña · Alejandro Requeijo",
+     "personas": [
+      {
+       "forma": "Elsa García Blas",
+       "estado": "candidata",
+       "id": "elsa-garcia-de-blas",
+       "nombre": "Elsa García de Blas",
+       "apoyos": [
+        "le llaman «Elsa» 11 veces"
+       ]
+      },
+      {
+       "forma": "Martínez Hoyos",
+       "estado": "automatica",
+       "id": "ainhoa-martinez-hoyos",
+       "nombre": "Ainhoa Martínez Hoyos"
+      },
+      {
+       "forma": "Jesús Maraña",
+       "estado": "automatica",
+       "id": "jesus-marana",
+       "nombre": "Jesús Maraña"
+      },
+      {
+       "forma": "Alejandro Lequejo",
+       "estado": "candidata",
+       "id": "alejandro-requeijo",
+       "nombre": "Alejandro Requeijo",
+       "apoyos": []
+      }
+     ]
+    },
+    {
+     "seg": 549,
+     "tipo": "conexion",
+     "texto": "han presentado una serie de exigencias al gobierno en funciones. Redacción de informativos, Esther Moreno, buenas noches"
+    },
+    {
+     "seg": 1701,
+     "tipo": "plato",
+     "texto": "Como les decía un colega que se ha ganado a pulso el reconocimiento de"
+    },
+    {
+     "seg": 4529,
+     "tipo": "conexion",
+     "texto": "Marcos Fernández, redacción informativos, cuéntanos buenas noches."
+    },
+    {
+     "seg": 5407,
+     "tipo": "conexion",
+     "texto": "gobierno en funciones Vamos hasta la redacción de informativos"
+    },
+    {
+     "seg": 6164,
+     "tipo": "conexion",
+     "texto": "La última palabra la tiene la Junta Electoral Central, Álvaro Jiménez, Redacción de Informativos."
+    },
+    {
+     "seg": 7389,
+     "tipo": "conexion",
+     "texto": "un llamamiento a la unidad interna del partido. Olivia Guillén, Redacción de Informativos, buenas noches,"
+    }
+   ]
+  },
   {
    "id": 17343993,
    "titulo": "La noche en 24 horas - 03/12/26",
