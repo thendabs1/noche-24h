@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T05:06:19+01:00",
+ "generado": "2026-12-11T11:11:14+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,56 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17352781,
+   "titulo": "La noche en 24 horas - 10/12/26",
+   "inicio": "2026-12-10T21:45:00+01:00",
+   "duracion_s": 9412,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/10-12-26/17352781/",
+   "subtitulos": "https://api.rtve.es/api/videos/17352781/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 86,
+     "tipo": "mesa",
+     "texto": "Gerardo Lorenzo · Marta Nebot",
+     "personas": [
+      {
+       "forma": "Gerardo Lorenzo",
+       "estado": "automatica",
+       "id": "gerardo-lorenzo",
+       "nombre": "Gerardo Lorenzo"
+      },
+      {
+       "forma": "Marta Nebot",
+       "estado": "automatica",
+       "id": "marta-nebot",
+       "nombre": "Marta Nebot"
+      }
+     ]
+    },
+    {
+     "seg": 2209,
+     "tipo": "presentacion",
+     "texto": "Ana Belén, Pepa Flores, Antonio Mí, buenas noches. Buenas noches,"
+    },
+    {
+     "seg": 3194,
+     "tipo": "plato",
+     "texto": "Jesús Núñez, codirector del Instituto de Estudios sobre Conflictos y Acción Humanitaria"
+    },
+    {
+     "seg": 4799,
+     "tipo": "conexion",
+     "texto": "comunicado y dicen que todo va sobre ruedas Vamos hasta la redacción de informativos."
+    },
+    {
+     "seg": 6017,
+     "tipo": "presentacion",
+     "texto": "Aunque, Olivia Guillén, buenas noches En todas están de acuerdo"
+    }
+   ]
+  },
   {
    "id": 17350888,
    "titulo": "La noche en 24 horas - 09/12/26",
