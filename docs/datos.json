@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T11:11:14+01:00",
+ "generado": "2026-12-15T13:38:18+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,43 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17358252,
+   "titulo": "La noche en 24 horas - 14/12/26",
+   "inicio": "2026-12-14T22:00:00+01:00",
+   "duracion_s": 9361,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/14-12-26/17358252/",
+   "subtitulos": "https://api.rtve.es/api/videos/17358252/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 146,
+     "tipo": "mesa",
+     "texto": "Carlos E. Cué · Laura García",
+     "personas": [
+      {
+       "forma": "Carlos Enordi",
+       "estado": "candidata",
+       "id": "carlos-e-cue",
+       "nombre": "Carlos E. Cué",
+       "apoyos": [
+        "esa noche también sale «Carlos Cue»",
+        "le llaman «Carlos» 18 veces"
+       ]
+      },
+      {
+       "forma": "Laura García",
+       "estado": null
+      }
+     ]
+    },
+    {
+     "seg": 4352,
+     "tipo": "presentacion",
+     "texto": "poderes. Génova, Álvaro Jiménez, buenas noches. Feijón ha desvelado que Vox también va a"
+    }
+   ]
+  },
   {
    "id": 17352781,
    "titulo": "La noche en 24 horas - 10/12/26",
@@ -3929,6 +3966,16 @@
     {
      "episodio": 17237861,
      "seg": 187
+    }
+   ]
+  },
+  {
+   "forma": "Laura García",
+   "veces": 1,
+   "noches": [
+    {
+     "episodio": 17358252,
+     "seg": 146
     }
    ]
   },
