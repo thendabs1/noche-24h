@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:38:18+01:00",
+ "generado": "2026-12-16T07:31:22+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,56 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17359514,
+   "titulo": "La noche en 24 horas - 15/12/26",
+   "inicio": "2026-12-15T22:00:00+01:00",
+   "duracion_s": 9201,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/15-12-26/17359514/",
+   "subtitulos": "https://api.rtve.es/api/videos/17359514/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 74,
+     "tipo": "presentacion",
+     "texto": "Audiencia Nacional Álvaro Jiménez, buenas noches. Sí, una prestación económica."
+    },
+    {
+     "seg": 127,
+     "tipo": "mesa",
+     "texto": "Luis Arroyo · Yolanda Gómez",
+     "personas": [
+      {
+       "forma": "Luis Arroyo",
+       "estado": "automatica",
+       "id": "luis-arroyo",
+       "nombre": "Luis Arroyo"
+      },
+      {
+       "forma": "Yolanda Gómez",
+       "estado": "automatica",
+       "id": "yolanda-gomez",
+       "nombre": "Yolanda Gómez"
+      }
+     ]
+    },
+    {
+     "seg": 4215,
+     "tipo": "plato",
+     "texto": "Ernesto E"
+    },
+    {
+     "seg": 6800,
+     "tipo": "conexion",
+     "texto": "Vamos a la redacción de informativos. Estés Moreno, buenas noches, cuéntanos"
+    },
+    {
+     "seg": 9175,
+     "tipo": "presentacion",
+     "texto": "El Ser, muy buenas noches. Así concluimos"
+    }
+   ]
+  },
   {
    "id": 17358252,
    "titulo": "La noche en 24 horas - 14/12/26",
