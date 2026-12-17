@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T07:31:22+01:00",
+ "generado": "2026-12-17T06:44:17+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,65 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17361505,
+   "titulo": "La noche en 24 horas - 16/12/26",
+   "inicio": "2026-12-16T22:00:00+01:00",
+   "duracion_s": 9537,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/16-12-26/17361505/",
+   "subtitulos": "https://api.rtve.es/api/videos/17361505/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 51,
+     "tipo": "mesa",
+     "texto": "Mariano Rajoy · Carmelo Encinas · Javier García Vila · Antón Losada · Lucía Méndez",
+     "personas": [
+      {
+       "forma": "Mariano Rajoy",
+       "estado": null
+      },
+      {
+       "forma": "Carmen Encinas",
+       "estado": "automatica",
+       "id": "carmelo-encinas",
+       "nombre": "Carmelo Encinas"
+      },
+      {
+       "forma": "Javier García Vila",
+       "estado": "automatica",
+       "id": "javier-garcia-vila",
+       "nombre": "Javier García Vila"
+      },
+      {
+       "forma": "Antón Lozada",
+       "estado": "automatica",
+       "id": "anton-losada",
+       "nombre": "Antón Losada"
+      },
+      {
+       "forma": "Lucía Méndez",
+       "estado": "automatica",
+       "id": "lucia-mendez",
+       "nombre": "Lucía Méndez"
+      }
+     ]
+    },
+    {
+     "seg": 3117,
+     "seg_fin": 4114,
+     "tipo": "entrevista",
+     "texto": "Picardo, en su despedida del Gobierno de Gibraltar: \"No creo que la Verja se vuelva a levantar\"",
+     "url": "https://www.rtve.es/play/videos/la-noche-en-24h/picardo-su-despedida-del-gobierno-gibraltar-no-creo-verja-se-vuelva-levantar/17361478/",
+     "presenta": "Fabián Picardo, muy buenas noches Buenas noches, bienvenido a Gibraltar y al mismo escenario en el que me habéis"
+    },
+    {
+     "seg": 7563,
+     "tipo": "conexion",
+     "texto": "También estará Vox y ya sabemos quién será su representante Nos vamos a la redacción de informativos."
+    }
+   ]
+  },
   {
    "id": 17359514,
    "titulo": "La noche en 24 horas - 15/12/26",
@@ -4026,6 +4085,16 @@
     {
      "episodio": 17358252,
      "seg": 146
+    }
+   ]
+  },
+  {
+   "forma": "Mariano Rajoy",
+   "veces": 1,
+   "noches": [
+    {
+     "episodio": 17361505,
+     "seg": 51
     }
    ]
   },
