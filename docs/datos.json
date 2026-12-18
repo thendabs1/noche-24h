@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T06:44:17+01:00",
+ "generado": "2026-12-18T03:14:26+01:00",
  "estado": {
   "rtve": {
    "valor": "ok",
@@ -20,6 +20,82 @@
   }
  ],
  "episodios": [
+  {
+   "id": 17365359,
+   "titulo": "La noche en 24 horas - 17/12/26",
+   "inicio": "2026-12-17T22:00:00+01:00",
+   "duracion_s": 9539,
+   "url": "https://www.rtve.es/play/videos/la-noche-en-24h/17-12-26/17365359/",
+   "subtitulos": "https://api.rtve.es/api/videos/17365359/subtitulos.json",
+   "estado": "ok",
+   "marcas": [
+    {
+     "seg": 58,
+     "tipo": "presentacion",
+     "texto": "Álvaro Jiménez, buenas noches. ¿Qué reacciones"
+    },
+    {
+     "seg": 128,
+     "tipo": "mesa",
+     "texto": "Pedro Vallín · Juanma Gloria Lomana · Juanma Lamet · Juan Cruz Ruiz",
+     "personas": [
+      {
+       "forma": "Pedro Bellín",
+       "estado": "candidata",
+       "id": "pedro-vallin",
+       "nombre": "Pedro Vallín",
+       "apoyos": [
+        "esa noche también sale «Pedro Vallín»"
+       ]
+      },
+      {
+       "forma": "Juanma Gloria Lomana",
+       "estado": null
+      },
+      {
+       "forma": "Juan Malamed",
+       "estado": "automatica",
+       "id": "juanma-lamet",
+       "nombre": "Juanma Lamet"
+      },
+      {
+       "forma": "Juan Cruz Ruiz",
+       "estado": null
+      }
+     ]
+    },
+    {
+     "seg": 769,
+     "tipo": "presentacion",
+     "texto": "Olivia Guillén, buenas noches. ¿Ha trascendido algo de ese encuentro ahí en Moncloa?"
+    },
+    {
+     "seg": 1836,
+     "tipo": "conexion",
+     "texto": "del partido piden una respuesta mucho más contundente. Vamos a la redacción de informativos."
+    },
+    {
+     "seg": 4605,
+     "tipo": "conexion",
+     "texto": "Nos vamos en directo hasta esa calle Bambú, la sede de Vox Álvaro Jiménez, buenas Noches, cuéntanos."
+    },
+    {
+     "seg": 4667,
+     "tipo": "mesa",
+     "texto": "Mesa de análisis (nombres no reconocidos)"
+    },
+    {
+     "seg": 5129,
+     "tipo": "conexion",
+     "texto": "dirige y coordina Pues volvemos en directo hasta la sede de Vox en la calle Bambú,"
+    },
+    {
+     "seg": 6991,
+     "tipo": "conexion",
+     "texto": "contundente de la que ha dado hasta ahora el Partido Popular La redacción de informativos, Estel Moreno, buenas noches."
+    }
+   ]
+  },
   {
    "id": 17361505,
    "titulo": "La noche en 24 horas - 16/12/26",
@@ -4075,6 +4151,26 @@
     {
      "episodio": 17237861,
      "seg": 187
+    }
+   ]
+  },
+  {
+   "forma": "Juan Cruz Ruiz",
+   "veces": 1,
+   "noches": [
+    {
+     "episodio": 17365359,
+     "seg": 128
+    }
+   ]
+  },
+  {
+   "forma": "Juanma Gloria Lomana",
+   "veces": 1,
+   "noches": [
+    {
+     "episodio": 17365359,
+     "seg": 128
     }
    ]
   },
